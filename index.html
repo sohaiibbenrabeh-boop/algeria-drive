@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>محاكي طرق الجزائر الحقيقية</title>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <div id="status">جاري تحميل طرق الجزائر الحقيقية...</div>
+    <div id="speed">السرعة: 0 كم/س</div>
+    <div id="cam-mode">الكاميرا: خارجية (C)</div>
+  </div>
+
+  <!-- أزرار الكلينوطون والكاميرا في الأعلى -->
+  <div id="top-controls">
+    <button id="btn-blinker-left" title="كلينوطون يسار (Q)">◀💡</button>
+    <button id="btn-hazard" title="أضواء الخطر (H)">⚠</button>
+    <button id="btn-blinker-right" title="كلينوطون يمين (E)">💡▶</button>
+    <button id="btn-cam" title="تغيير الكاميرا (C)">📷</button>
+  </div>
+
+  <!-- أزرار القيادة للهاتف -->
+  <div id="mobile-controls">
+    <div class="left-pad">
+      <button id="btn-left">◀</button>
+      <button id="btn-right">▶</button>
+    </div>
+    <div class="right-pad">
+      <button id="btn-brake">فرامل</button>
+      <button id="btn-gas">بنزين</button>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
+
